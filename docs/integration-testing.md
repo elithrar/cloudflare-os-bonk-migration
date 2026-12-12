@@ -39,7 +39,7 @@ in another process.** Most of what follows falls out of that.
 of process, so a faked clock is invisible to it. `isTokenExpired()`'s 30-second skew is inside
 `gatekeeper-shared` and evaluated inside the Worker.
 
-(Fake timers *do* work for in-isolate unit tests under `vitest-pool-workers`, where the test runs
+(Fake timers *do* work for in-isolate unit tests under `vitest-plugin`, where the test runs
 inside the same isolate)
 
 ### A fixture gatekeeper, not a real one, for the overseer's own logic

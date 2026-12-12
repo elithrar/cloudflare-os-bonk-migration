@@ -16,12 +16,12 @@
     "@gadgets/configurator-ui": "workspace:*",
     "@gadgets/workshop-shared": "workspace:*",
     "capnweb": "^0.8.0",
-    "capnweb-validate": "0.2.1",
+    "capnweb-validate": "0.2.4",
     "node-html-parser": "^7.1.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
-    "vitest": "^4.1.12",
+    "vitest": "^5.1.2",
     "wrangler": "^4.173.1"
   }
 }
